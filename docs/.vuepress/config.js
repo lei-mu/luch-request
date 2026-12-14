@@ -17,13 +17,15 @@ module.exports = {
     ['meta', {'name': 'author', content: 'luch'}],
     ['meta', {'name': 'keywords', content: 'luch,luch-requst,luch-request官网,luch的个人博客,uni-app,request插件,uni request封装,uni request插件'}],
     ['script', {}, `
-          var _hmt = _hmt || [];
+         <script>
+var _hmt = _hmt || [];
 (function() {
   var hm = document.createElement("script");
-  hm.src = "https://hm.baidu.com/hm.js?d64f5f90a8b778dcc6ae876318d0b091";
+  hm.src = "https://hm.baidu.com/hm.js?5cfca75cd1fd63825de88eecc24a11b6";
   var s = document.getElementsByTagName("script")[0]; 
   s.parentNode.insertBefore(hm, s);
 })();
+</script>
         `]
   ],
   themeConfig: {
