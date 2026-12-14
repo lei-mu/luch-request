@@ -17,7 +17,6 @@ module.exports = {
     ['meta', {'name': 'author', content: 'luch'}],
     ['meta', {'name': 'keywords', content: 'luch,luch-requst,luch-request官网,luch的个人博客,uni-app,request插件,uni request封装,uni request插件'}],
     ['script', {}, `
-         <script>
 var _hmt = _hmt || [];
 (function() {
   var hm = document.createElement("script");
@@ -25,7 +24,6 @@ var _hmt = _hmt || [];
   var s = document.getElementsByTagName("script")[0]; 
   s.parentNode.insertBefore(hm, s);
 })();
-</script>
         `]
   ],
   themeConfig: {
